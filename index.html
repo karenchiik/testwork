@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Same-day appliance repair across the USA. Certified technicians for refrigerators, washers, dryers, ovens, and dishwashers."
+    />
+    <title>Appliance Repair USA — Same-day Service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Appliance Repair USA">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>Appliance Repair</strong>
+            <span class="muted">USA</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Site">
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#how">How it works</a>
+          <a class="nav-link" href="#coverage">Coverage</a>
+          <a class="nav-link" href="#contact">Book service</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="pill" href="tel:+18005551234" aria-label="Call us">
+            <span aria-hidden="true">Call:</span> (800) 555‑1234
+          </a>
+          <a class="btn btn-primary" href="#contact">Book now</a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="sr-only">Open menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <div class="container mobile-menu-inner">
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#how">How it works</a>
+          <a class="nav-link" href="#coverage">Coverage</a>
+          <a class="nav-link" href="#contact">Book service</a>
+          <a class="btn btn-secondary" href="tel:+18005551234">Call (800) 555‑1234</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Same‑day appliance repair</p>
+            <h1>Fast, honest repairs for your home appliances.</h1>
+            <p class="lead">
+              Certified technicians. Clear pricing. Repairs for refrigerators, washers, dryers, ovens, and dishwashers —
+              across the USA.
+            </p>
+            <div class="note">
+              <strong>We take on any breakdown.</strong>
+              <span class="muted">From simple maintenance to complex electrical & mechanical issues.</span>
+            </div>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#contact">Book a technician</a>
+              <a class="btn btn-ghost" href="#services">View services</a>
+            </div>
+            <ul class="trust">
+              <li><strong>1–2h</strong><span>arrival windows</span></li>
+              <li><strong>90 days</strong><span>workmanship warranty</span></li>
+              <li><strong>Upfront</strong><span>diagnosis & estimate</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card" aria-label="Quick facts">
+            <div class="hero-card-top">
+              <h2 class="h3">Most common fixes</h2>
+              <p class="muted">We handle brands like Whirlpool, GE, Samsung, LG, Bosch, Frigidaire and more.</p>
+            </div>
+            <div class="stat-grid" role="list">
+              <div class="stat" role="listitem">
+                <p class="stat-title">Refrigerator not cooling</p>
+                <p class="stat-sub">Same‑day available</p>
+              </div>
+              <div class="stat" role="listitem">
+                <p class="stat-title">Washer not draining</p>
+                <p class="stat-sub">Parts on hand</p>
+              </div>
+              <div class="stat" role="listitem">
+                <p class="stat-title">Dryer no heat</p>
+                <p class="stat-sub">Safe diagnostics</p>
+              </div>
+              <div class="stat" role="listitem">
+                <p class="stat-title">Oven won’t start</p>
+                <p class="stat-sub">Clear estimate</p>
+              </div>
+            </div>
+            <div class="hero-card-bottom">
+              <a class="btn btn-secondary w-full" href="#contact">Get a quote</a>
+              <p class="tiny muted">No spam. We’ll confirm by phone or text.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2>Services</h2>
+            <p class="muted">Select a service below — or just describe the issue, and we’ll route the right technician.</p>
+            <p class="tiny muted">
+              <strong>We handle any appliance issue.</strong> Pricing below is approximate and depends on parts, brand and
+              complexity.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-top">
+                <h3>Refrigerator repair</h3>
+                <span class="price">from $99</span>
+              </div>
+              <p class="muted">Not cooling, leaking, loud noises, ice maker issues, faulty thermostat.</p>
+              <ul class="bullets">
+                <li>Compressor & sealed system checks</li>
+                <li>Fan motors, sensors, defrost problems</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Washer repair</h3>
+                <span class="price">from $89</span>
+              </div>
+              <p class="muted">Won’t drain/spin, error codes, water not filling, excessive vibration.</p>
+              <ul class="bullets">
+                <li>Pump, belt, lid switch diagnostics</li>
+                <li>Hoses, valves, control board tests</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Dryer repair</h3>
+                <span class="price">from $89</span>
+              </div>
+              <p class="muted">No heat, won’t start, takes too long to dry, burning smell, noisy drum.</p>
+              <ul class="bullets">
+                <li>Heating element & thermostat checks</li>
+                <li>Vent safety inspection</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Oven & range repair</h3>
+                <span class="price">from $109</span>
+              </div>
+              <p class="muted">Not heating evenly, won’t ignite, display problems, burner issues.</p>
+              <ul class="bullets">
+                <li>Gas & electric troubleshooting</li>
+                <li>Igniters, sensors, wiring tests</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Dishwasher repair</h3>
+                <span class="price">from $99</span>
+              </div>
+              <p class="muted">Not draining, poor cleaning, leaks, door latch issues, strange noises.</p>
+              <ul class="bullets">
+                <li>Circulation pump & filter service</li>
+                <li>Float switch & leak detection</li>
+              </ul>
+            </article>
+
+            <article class="card highlight">
+              <div class="card-top">
+                <h3>Maintenance & tune‑up</h3>
+                <span class="price">from $79</span>
+              </div>
+              <p class="muted">Prevent breakdowns and lower energy use with a quick seasonal check.</p>
+              <ul class="bullets">
+                <li>Cleaning, calibration, safety checks</li>
+                <li>Recommendations before parts fail</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="how">
+        <div class="container">
+          <div class="section-head">
+            <h2>How it works</h2>
+            <p class="muted">A simple process designed around your schedule.</p>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <div class="step-num" aria-hidden="true">1</div>
+              <div class="step-body">
+                <h3>Tell us the issue</h3>
+                <p class="muted">Describe the problem and your appliance type. We’ll ask 1–2 quick questions.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">2</div>
+              <div class="step-body">
+                <h3>Get a confirmed appointment</h3>
+                <p class="muted">We confirm a time window and share the diagnostic fee upfront.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">3</div>
+              <div class="step-body">
+                <h3>Repair with clear pricing</h3>
+                <p class="muted">You approve the estimate before work begins. Most fixes are completed on the first visit.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="coverage">
+        <div class="container coverage">
+          <div class="coverage-copy">
+            <h2>Coverage across the USA</h2>
+            <p class="muted">
+              We service major metro areas and surrounding suburbs. If you’re unsure, submit a request — we’ll confirm
+              availability in minutes.
+            </p>
+            <div class="badges" aria-label="Coverage highlights">
+              <span class="badge">Same‑day slots</span>
+              <span class="badge">Licensed & insured</span>
+              <span class="badge">Text updates</span>
+              <span class="badge">Warranty included</span>
+            </div>
+          </div>
+          <div class="coverage-panel" aria-label="Popular service areas">
+            <h3 class="h3">Popular areas</h3>
+            <ul class="city-grid">
+              <li>New York, NY</li>
+              <li>Los Angeles, CA</li>
+              <li>Chicago, IL</li>
+              <li>Houston, TX</li>
+              <li>Miami, FL</li>
+              <li>Seattle, WA</li>
+              <li>Atlanta, GA</li>
+              <li>Phoenix, AZ</li>
+            </ul>
+            <p class="tiny muted">Don’t see your city? We likely still cover nearby suburbs.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <h2>Book a service call</h2>
+            <p class="muted">
+              Fill out the form and we’ll contact you to confirm the appointment. You can also call us directly.
+            </p>
+            <p class="tiny muted">
+              <strong>Any breakdown, any brand.</strong> If it’s an appliance problem — we’ll take care of it.
+            </p>
+
+            <div class="contact-box">
+              <p class="tiny muted">Prefer phone?</p>
+              <a class="btn btn-secondary w-full" href="tel:+18005551234">Call (800) 555‑1234</a>
+              <p class="tiny muted">Mon–Sat, 8am–8pm local time</p>
+            </div>
+          </div>
+
+          <form class="form" id="booking-form" novalidate>
+            <div class="form-head">
+              <h3 class="h3">Request an appointment</h3>
+              <p class="muted">Fields marked with * are required.</p>
+            </div>
+
+            <div class="field">
+              <label for="name">Name *</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="John Smith"
+                required
+                minlength="2"
+                maxlength="60"
+              />
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number *</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                autocomplete="tel"
+                placeholder="(555) 123‑4567"
+                required
+              />
+              <p class="error" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="problem">Problem description *</label>
+              <textarea
+                id="problem"
+                name="problem"
+                rows="5"
+                placeholder="Example: Refrigerator is not cooling. Started yesterday. Model: ..."
+                required
+                minlength="10"
+                maxlength="700"
+              ></textarea>
+              <p class="error" id="problem-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-meta">
+              <label class="checkbox">
+                <input id="consent" name="consent" type="checkbox" required />
+                <span>
+                  I agree to be contacted by phone/SMS regarding my request. *
+                  <span class="tiny muted">Message & data rates may apply.</span>
+                </span>
+              </label>
+              <p class="error" id="consent-error" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary w-full" type="submit">Submit request</button>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              <strong>Request sent.</strong>
+              <span>We’ll contact you shortly to confirm a time window.</span>
+            </div>
+            <p class="tiny muted">
+              By submitting, you agree we may contact you by phone/SMS/email regarding your request.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <strong>Appliance Repair</strong>
+              <span class="muted">USA</span>
+            </span>
+          </div>
+          <p class="muted">
+            Reliable appliance repairs with clear pricing, certified technicians, and friendly support.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-title">Navigation</p>
+            <a href="#services">Services</a>
+            <a href="#how">How it works</a>
+            <a href="#coverage">Coverage</a>
+            <a href="#contact">Book service</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-title">Contact</p>
+            <a href="tel:+18005551234">(800) 555‑1234</a>
+            <a href="mailto:service@appliancerepairusa.com">service@appliancerepairusa.com</a>
+            <span class="tiny muted">Mon–Sat, 8am–8pm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span class="tiny muted">© <span id="year"></span> Appliance Repair USA. All rights reserved.</span>
+        <a class="tiny muted" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
